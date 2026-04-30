@@ -1,9 +1,11 @@
 # Product-Line-Profitability-Margin-Performance-Analysis-for-Nassau-Candy-Distributor
-Background and Context:
+**Background and Context:**
+
 For distributors like Nassau Candy, sales volume alone is misleading. Some products:
-	• Sell in high volume but generate low profit
-	• Consume disproportionate manufacturing or operational cost
-	• Appear successful but weaken overall margins
+
+• Sell in high volume but generate low profit
+• Consume disproportionate manufacturing or operational cost
+• Appear successful but weaken overall margins
 To remain competitive, the company must understand:
 	• Which products truly drive profit
 	• Which divisions underperform financially
