@@ -1,7 +1,7 @@
 # Product-Line-Profitability-Margin-Performance-Analysis-for-Nassau-Candy-Distributor
 **Background and Context:**
 
-For distributors like Nassau Candy, sales volume alone is misleading. Some products:
+For distributors like Nassau Candy, sales volume alone is misleading. Some products
 
 • Sell in high volume but generate low profit
 
